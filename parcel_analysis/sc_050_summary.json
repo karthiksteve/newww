@@ -1,0 +1,13 @@
+{
+  "num_parcels": 1,
+  "total_pixel_area": 129,
+  "min_area_px": 129,
+  "max_area_px": 129,
+  "mean_area_px": 129.0,
+  "std_area_px": 0.0,
+  "median_area_px": 129,
+  "largest_parcel_id": 1,
+  "largest_parcel_pct": 100.0,
+  "smallest_parcel_id": 1,
+  "smallest_parcel_pct": 100.0
+}
